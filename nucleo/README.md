@@ -1,12 +1,13 @@
  Núcleo
- Aquí va el código del servidor, la transcripción y el detector de estafas.
-¿Quiénes están aquí?
+Aquí va el código del servidor, la transcripción y el detector de estafas.
 Daniel
 Karla
-Esperanza (también apoya a La Cara)
-Mildreth (apoyo)
+Esperanza
+Mildreth
+
 Lo que ya está hecho:
-Servidor WebSocket base (FastAPI): recibe texto y devuelve una respuesta. ¡Funcionando!
+Servidor WebSocket base FastAPI: recibe texto y devuelve una respuesta.
+
 En qué se trabaja
 Servidor base encargado de recibir y responder mensajes
 Detector de estafas — analizar el texto y decidir si es verde, amarillo o rojo.(Esto empieza cuando detective entregue las frases de los casos reales)
