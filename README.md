@@ -23,6 +23,3 @@ Estamos trabajando en un plan de 4 semanas. el detalle de tareas por equipo est�
 ¿Eres nueva en el equipo?
 Entra a la carpeta de tu equipo.
 Lee el README de tu carpeta para saber qué hacer.
-
----
-Líderes del proyecto: Caro y Agus
