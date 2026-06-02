@@ -2,7 +2,7 @@ MyKanan
 App que detecta intentos de fraude y extorsión durante llamadas telefónicas y avisa al usuario con un semáforo de riesgo.
 Cuando algo en una llamada suena sospechoso, el usuario activa MyKanan. La app graba (solo en ese momento), transcribe lo que se dice y un agente de inteligencia artificial analiza la conversación para avisar si parece una estafa.
 
-¿Cómo avisa la app? Semáforo de 3 niveles
+Visa con un semáforo de 3 niveles
 Verde	Llamada normal.	Todo bien, sin riesgos detectados
 Amarillo	Comportamiento sospechoso.	Mantente alerta, no compartas información personal
 Rojo	Alta probabilidad de estafa.	Mantén la calma, cuelga y verifica con tu familia o autoridades
